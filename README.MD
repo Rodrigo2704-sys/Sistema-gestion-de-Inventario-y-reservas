@@ -17,7 +17,7 @@ RF-06 (Movimientos de stock): Todo cambio manual de stock (entradas, bajas por d
 
 Reservas
 
-RF-07 (Crear reserva): Un usuario puede reservar una cantidad de uno o varios recursos especificando fecha_inicio y fecha_fin. El sistema debe validar que las fechas sean coherentes y que exista stock suficiente.
+RF-07 (Crear reserva): Un usuario puede reservar una cantidad de uno o varios recursos especificando fecha_inicio y fecha_fin. El sistema debe validar que las fechas sean coherentes y que exista un stock suficiente.
 
 RF-08 (Ciclo de vida de la reserva): Las reservas deben pasar por estados controlados: pendiente → confirmada → completada o cancelada. Al cancelar o completar, el stock comprometido se libera automáticamente.
 
