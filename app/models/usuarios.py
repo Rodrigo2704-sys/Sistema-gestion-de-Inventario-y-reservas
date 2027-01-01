@@ -1,4 +1,3 @@
-
 from sqlalchemy import Column, Integer, String, Boolean, DateTime, func
 from app.core.database import Base
 from app.core.rol import rol
